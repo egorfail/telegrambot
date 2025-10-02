@@ -1,7 +1,7 @@
 import telebot
 
 # Замените 'YOUR_BOT_TOKEN' на реальный токен, полученный от @BotFather
-API_TOKEN = 'YOUR_BOT_TOKEN'
+API_TOKEN = 7752836644:AAE6ocdXl3NQy_SUDnTfSY_J2vROq_Jffes
 bot = telebot.TeleBot(API_TOKEN)
 
 # Словарь для хранения данных пользователей
